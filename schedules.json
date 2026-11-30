@@ -1,6 +1,6 @@
 {
   "week": "Nov 29 – Dec 5, 2026",
-  "updated": "Sun, Nov 29, 12:04 PM",
+  "updated": "Sun, Nov 29, 9:06 PM",
   "cleaners": {
     "tish": [
       {
@@ -449,6 +449,21 @@
         "notes": " | <p>Kitchen only, 3 bathrooms only.</p><p>Just moved in so should be pretty clean,</p><p>Previously we did her move out in Mercer Island</p>",
         "team": "Sarah/Claire",
         "id": 13913841
+      },
+      {
+        "day": "Fri",
+        "dayNum": 5,
+        "date": "2026-12-04",
+        "customer": "Sarah DiChiara",
+        "address": "9848 Northeast 30th Street\n                                  Bellevue, WA 98004",
+        "phone": "4342217938",
+        "package": "Touch-Up Biweekly",
+        "time": "<b>2026-12-04 09:00AM - 10:15AM PST</b>",
+        "price": "227.00",
+        "payment": "None",
+        "notes": "",
+        "team": "Sarah",
+        "id": 14884624
       },
       {
         "day": "Fri",
