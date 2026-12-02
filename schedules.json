@@ -19,21 +19,6 @@
         "id": 14211486
       },
       {
-        "day": "Thur",
-        "dayNum": 4,
-        "date": "2026-12-03",
-        "customer": "C Jacobs",
-        "address": "9429 255th Avenue Northeast, Redmond, WA, 98053\n                                  Bellevue, WA 98005",
-        "phone": "646-431-2887",
-        "package": "Premium Weekly",
-        "time": "<b>2026-12-03 1:00PM - 03:30PM PDT</b>",
-        "price": "325.00",
-        "payment": "None",
-        "notes": "Regular Cleaning Schedule",
-        "team": "Tish/Megan",
-        "id": 14344292
-      },
-      {
         "day": "Fri",
         "dayNum": 5,
         "date": "2026-12-04",
@@ -126,6 +111,21 @@
         "id": 14106016
       },
       {
+        "day": "Wed",
+        "dayNum": 3,
+        "date": "2026-12-02",
+        "customer": "C Jacobs",
+        "address": "9429 255th Avenue Northeast, Redmond, WA, 98053\n                                  Bellevue, WA 98005",
+        "phone": "646-431-2887",
+        "package": "Premium Weekly",
+        "time": "<b>2026-12-02 4:00PM - 06:30PM PDT</b>",
+        "price": "325.00",
+        "payment": "None",
+        "notes": "Regular Cleaning Schedule",
+        "team": "Erika/Megan",
+        "id": 14344292
+      },
+      {
         "day": "Thu",
         "dayNum": 4,
         "date": "2026-12-03",
@@ -139,21 +139,6 @@
         "notes": "<p>Client request for Megan&nbsp;</p>",
         "team": "Megan",
         "id": 15142824
-      },
-      {
-        "day": "Thur",
-        "dayNum": 4,
-        "date": "2026-12-03",
-        "customer": "C Jacobs",
-        "address": "9429 255th Avenue Northeast, Redmond, WA, 98053\n                                  Bellevue, WA 98005",
-        "phone": "646-431-2887",
-        "package": "Premium Weekly",
-        "time": "<b>2026-12-03 1:00PM - 03:30PM PDT</b>",
-        "price": "325.00",
-        "payment": "None",
-        "notes": "Regular Cleaning Schedule",
-        "team": "Tish/Megan",
-        "id": 14344292
       },
       {
         "day": "Thu",
@@ -280,6 +265,21 @@
         "notes": " | <p><span style=\"color: rgb(51, 51, 51); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243);\">They don't need all areas of the home cleaned, just the bathrooms, main living areas and kitchen. Used online 3D floorplan of their home from developer ~3000sqft of the cleaning space they are asking&nbsp;</span></p><p><span style=\"color: rgb(51, 51, 51); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243);\">The wife works at home and will be the main contact and will do a walk through.</span></p>",
         "team": "Megan/Erika",
         "id": 14106016
+      },
+      {
+        "day": "Wed",
+        "dayNum": 3,
+        "date": "2026-12-02",
+        "customer": "C Jacobs",
+        "address": "9429 255th Avenue Northeast, Redmond, WA, 98053\n                                  Bellevue, WA 98005",
+        "phone": "646-431-2887",
+        "package": "Premium Weekly",
+        "time": "<b>2026-12-02 4:00PM - 06:30PM PDT</b>",
+        "price": "325.00",
+        "payment": "None",
+        "notes": "Regular Cleaning Schedule",
+        "team": "Erika/Megan",
+        "id": 14344292
       }
     ],
     "nick": [
