@@ -1,6 +1,6 @@
 {
   "week": "Dec 6 – Dec 12, 2026",
-  "updated": "Sun, Dec 6, 2:08 PM",
+  "updated": "Sun, Dec 6, 6:22 PM",
   "cleaners": {
     "nick": [
       {
@@ -30,7 +30,7 @@
         "price": "732.00",
         "payment": "None",
         "notes": "",
-        "team": "Nick/May",
+        "team": "Nick/Sarina",
         "id": 15295695
       },
       {
@@ -113,6 +113,21 @@
         "id": 15295888
       },
       {
+        "day": "Thur",
+        "dayNum": 4,
+        "date": "2026-12-10",
+        "customer": "C Jacobs",
+        "address": "9429 255th Avenue Northeast, Redmond, WA, 98053\n                                  Bellevue, WA 98005",
+        "phone": "646-431-2887",
+        "package": "Premium Weekly",
+        "time": "<b>2026-12-10 1:00PM - 03:30PM PDT</b>",
+        "price": "325.00",
+        "payment": "None",
+        "notes": "Regular Cleaning Schedule",
+        "team": "Tish/Megan",
+        "id": 14344292
+      },
+      {
         "day": "Fri",
         "dayNum": 5,
         "date": "2026-12-11",
@@ -143,21 +158,6 @@
         "notes": " | <p><b>During&nbsp;</b><span style=\"margin: 0px; padding: 0px;\"><strong>the summer,&nbsp;</strong>please knock on the kids' door and make sure the room is</span>&nbsp;cleaned.&nbsp;</p><p><b>UPDATED INSTRUCTION PLEASE READ</b></p><p><b>Monday Cleanings - PREMIUM -</b></p><p>•&nbsp; Sanitize all kitchen surfaces and appliances</p><p>•&nbsp; Sanitize all bathrooms - master spot check for mold if so use bestbet cream cleanser</p><p>•&nbsp; Sweep and mop all floors</p><p>•&nbsp; Vacuum carpeted areas/rugs and workout room.</p><p>•&nbsp; Empty garbage cans and replace liners</p><p>•&nbsp; NO bed linen change just make all beds - pull tight duvet and bed sheets.</p><p>•&nbsp; Washing one sink load of dishes</p><p>•&nbsp; Rotate cleaning of vertical surfaces such as baseboards, windows, and doors</p><p>•&nbsp; High dusting for ceiling fans, light fixtures, air vents, and cobwebs</p><p>•&nbsp; spot check guest room/bathroom in renovated part of the garage.</p><ul><li>Touch up guest room and bathroom.&nbsp;</li></ul><p><b>Friday Cleanings:</b></p><p>•&nbsp; Sanitize all kitchen surfaces and appliances</p><p>•&nbsp; Sanitize all bathrooms - please&nbsp;<span style=\"-webkit-text-size-adjust: 100%;\">change bath rugs.</span></p><p>•&nbsp; Sweep and mop all floors</p><p>•&nbsp; vacuum carpeted areas/rugs</p><p>•&nbsp; Make all beds</p><p>•&nbsp; Empty garbage cans and replace liners</p><p>•&nbsp; Light horizontal surface dusting</p><p>•&nbsp; Changing of bed linens</p><p>•&nbsp; Master and Mia’s room linens are in the hallways closet next to the laundry basket. Master bedding is first two shelves of bedding, shelf below is Mias</p><p>•&nbsp; Itay - room next to master, bedding is in closet inside the room, top left corner, comforter change located beneath the bed in storage box/bag</p><p>•&nbsp; Jonathan - Adi will let us know if his room needs cleaning or not.&nbsp;</p><ul><li>Touch up guest room and bathroom.&nbsp;</li></ul>",
         "team": "Tish/May",
         "id": 14211487
-      },
-      {
-        "day": "Tue",
-        "dayNum": 2,
-        "date": "2026-12-08",
-        "customer": "Kellie Gronski",
-        "address": "3607 40th Avenue West\n                                  Seattle, WA 98199",
-        "phone": "2066019275",
-        "package": "Move-In/Out",
-        "time": "<b>2026-12-08 09:00AM - 02:00PM PST</b>",
-        "price": "732.00",
-        "payment": "None",
-        "notes": "",
-        "team": "Nick/May",
-        "id": 15295695
       },
       {
         "day": "Wed",
@@ -252,6 +252,21 @@
         "id": 14724841
       },
       {
+        "day": "Thur",
+        "dayNum": 4,
+        "date": "2026-12-10",
+        "customer": "C Jacobs",
+        "address": "9429 255th Avenue Northeast, Redmond, WA, 98053\n                                  Bellevue, WA 98005",
+        "phone": "646-431-2887",
+        "package": "Premium Weekly",
+        "time": "<b>2026-12-10 1:00PM - 03:30PM PDT</b>",
+        "price": "325.00",
+        "payment": "None",
+        "notes": "Regular Cleaning Schedule",
+        "team": "Tish/Megan",
+        "id": 14344292
+      },
+      {
         "day": "Thu",
         "dayNum": 4,
         "date": "2026-12-10",
@@ -280,6 +295,38 @@
         "notes": " | <p>Touch up cleaning- horizontal surfaces only </p><p>2 offices inside and main reception desk</p><p>board room&nbsp;</p><p>main entrance has a waiting room - dust sweep &amp; mop</p><p>Kitchen/break room - countertops and spot check inside of fridge and outside.</p><p>exam rooms and ultrasound room</p><p>2 half baths - toilet and sink sweep and mop</p>",
         "team": "Megan",
         "id": 13514230
+      }
+    ],
+    "sarina": [
+      {
+        "day": "Tue",
+        "dayNum": 2,
+        "date": "2026-12-08",
+        "customer": "Kellie Gronski",
+        "address": "3607 40th Avenue West\n                                  Seattle, WA 98199",
+        "phone": "2066019275",
+        "package": "Move-In/Out",
+        "time": "<b>2026-12-08 09:00AM - 02:00PM PST</b>",
+        "price": "732.00",
+        "payment": "None",
+        "notes": "",
+        "team": "Nick/Sarina",
+        "id": 15295695
+      },
+      {
+        "day": "Fri",
+        "dayNum": 5,
+        "date": "2026-12-11",
+        "customer": "miranda Yang",
+        "address": "12550 120th ave NEunit 216\n                                  kirkland, WA 98034",
+        "phone": "5175759334",
+        "package": "Premium Monthly",
+        "time": "<b>2026-12-11 09:00AM - 10:00AM PST</b>",
+        "price": "206.00",
+        "payment": "None",
+        "notes": "",
+        "team": "Sarina",
+        "id": 15157756
       }
     ],
     "erika": [
@@ -344,23 +391,6 @@
         "notes": " | <p>She will provide a key, this is a senior living home. May need to sign in at the front desk. She will provide a key so we can come anytime.</p><p>just wants dusting for all her decorations, and regular bathroom cleaning. Only has a kitchenette so no stove.</p>",
         "team": "May/Sarah",
         "id": 14972289
-      }
-    ],
-    "sarina": [
-      {
-        "day": "Fri",
-        "dayNum": 5,
-        "date": "2026-12-11",
-        "customer": "miranda Yang",
-        "address": "12550 120th ave NEunit 216\n                                  kirkland, WA 98034",
-        "phone": "5175759334",
-        "package": "Premium Monthly",
-        "time": "<b>2026-12-11 09:00AM - 10:00AM PST</b>",
-        "price": "206.00",
-        "payment": "None",
-        "notes": "",
-        "team": "Sarina",
-        "id": 15157756
       }
     ]
   }
