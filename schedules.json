@@ -210,21 +210,6 @@
         "day": "Wed",
         "dayNum": 3,
         "date": "2026-12-23",
-        "customer": "Kenny Lane",
-        "address": "7005 Alonzo Avenue NorthwestUnit B\n                                  Seattle, WA 98117",
-        "phone": "2069992116",
-        "package": "Premium Monthly",
-        "time": "<b>2026-12-23 01:30AM - 3:45AM PST</b>",
-        "price": "246.00",
-        "payment": "None",
-        "notes": " | <p>Townhouse complex located behind a home</p><p>No need to change sheets or make the bed.</p><p>2 cats and 1 husky</p>",
-        "team": "May/Erika",
-        "id": 14342589
-      },
-      {
-        "day": "Wed",
-        "dayNum": 3,
-        "date": "2026-12-23",
         "customer": "Roz Greene",
         "address": "13350 Southeast 26th Street328\n                                  Bellevue, WA 98005",
         "phone": "4257656903",
@@ -235,6 +220,21 @@
         "notes": " | <p>She will provide a key, this is a senior living home. May need to sign in at the front desk. She will provide a key so we can come anytime.</p><p>just wants dusting for all her decorations, and regular bathroom cleaning. Only has a kitchenette so no stove.</p>",
         "team": "May/Erika",
         "id": 14972290
+      },
+      {
+        "day": "Wed",
+        "dayNum": 3,
+        "date": "2026-12-23",
+        "customer": "Kenny Lane",
+        "address": "7005 Alonzo Avenue NorthwestUnit B\n                                  Seattle, WA 98117",
+        "phone": "2069992116",
+        "package": "Premium Monthly",
+        "time": "<b>2026-12-23 01:30AM - 3:45AM PST</b>",
+        "price": "246.00",
+        "payment": "None",
+        "notes": " | <p>Townhouse complex located behind a home</p><p>No need to change sheets or make the bed.</p><p>2 cats and 1 husky</p>",
+        "team": "May/Erika",
+        "id": 14342589
       }
     ],
     "claire": [
@@ -259,21 +259,6 @@
         "day": "Wed",
         "dayNum": 3,
         "date": "2026-12-23",
-        "customer": "Kenny Lane",
-        "address": "7005 Alonzo Avenue NorthwestUnit B\n                                  Seattle, WA 98117",
-        "phone": "2069992116",
-        "package": "Premium Monthly",
-        "time": "<b>2026-12-23 01:30AM - 3:45AM PST</b>",
-        "price": "246.00",
-        "payment": "None",
-        "notes": " | <p>Townhouse complex located behind a home</p><p>No need to change sheets or make the bed.</p><p>2 cats and 1 husky</p>",
-        "team": "May/Erika",
-        "id": 14342589
-      },
-      {
-        "day": "Wed",
-        "dayNum": 3,
-        "date": "2026-12-23",
         "customer": "Roz Greene",
         "address": "13350 Southeast 26th Street328\n                                  Bellevue, WA 98005",
         "phone": "4257656903",
@@ -284,6 +269,21 @@
         "notes": " | <p>She will provide a key, this is a senior living home. May need to sign in at the front desk. She will provide a key so we can come anytime.</p><p>just wants dusting for all her decorations, and regular bathroom cleaning. Only has a kitchenette so no stove.</p>",
         "team": "May/Erika",
         "id": 14972290
+      },
+       {
+        "day": "Wed",
+        "dayNum": 3,
+        "date": "2026-12-23",
+        "customer": "Kenny Lane",
+        "address": "7005 Alonzo Avenue NorthwestUnit B\n                                  Seattle, WA 98117",
+        "phone": "2069992116",
+        "package": "Premium Monthly",
+        "time": "<b>2026-12-23 01:30AM - 3:45AM PST</b>",
+        "price": "246.00",
+        "payment": "None",
+        "notes": " | <p>Townhouse complex located behind a home</p><p>No need to change sheets or make the bed.</p><p>2 cats and 1 husky</p>",
+        "team": "May/Erika",
+        "id": 14342589
       }
     ]
   }
