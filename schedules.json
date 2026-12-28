@@ -19,21 +19,6 @@
         "id": 15395824
       },
       {
-        "day": "Mon",
-        "dayNum": 1,
-        "date": "2026-12-28",
-        "customer": "C Jacobs",
-        "address": "9429 255th Avenue Northeast, Redmond, WA, 98053\n                                  Bellevue, WA 98005",
-        "phone": "646-431-2887",
-        "package": "Premium Weekly",
-        "time": "<b>2026-12-28 1:00PM - 03:30PM PDT</b>",
-        "price": "325.00",
-        "payment": "None",
-        "notes": "Regular Cleaning Schedule",
-        "team": "Megan/Tish",
-        "id": 14344292
-      },
-      {
         "day": "Tue",
         "dayNum": 2,
         "date": "2026-12-29",
@@ -109,21 +94,6 @@
         "notes": "",
         "team": "Megan/Tish",
         "id": 15395824
-      },
-      {
-        "day": "Mon",
-        "dayNum": 1,
-        "date": "2026-12-28",
-        "customer": "C Jacobs",
-        "address": "9429 255th Avenue Northeast, Redmond, WA, 98053\n                                  Bellevue, WA 98005",
-        "phone": "646-431-2887",
-        "package": "Premium Weekly",
-        "time": "<b>2026-12-28 1:00PM - 03:30PM PDT</b>",
-        "price": "325.00",
-        "payment": "None",
-        "notes": "Regular Cleaning Schedule",
-        "team": "Megan/Tish",
-        "id": 14344292
       },
       {
         "day": "Thu",
