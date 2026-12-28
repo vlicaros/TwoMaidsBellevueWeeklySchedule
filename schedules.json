@@ -1,6 +1,6 @@
 {
   "week": "Dec 28 – Jan 3, 2027",
-  "updated": "Sun, Dec 27, 4:27 PM",
+  "updated": "Mon, Dec 28, 10:59 AM",
   "cleaners": {
     "megan": [
       {
@@ -30,7 +30,7 @@
         "price": "325.00",
         "payment": "None",
         "notes": "Regular Cleaning Schedule",
-        "team": "Megan/Tish",
+        "team": "Claire/Megan",
         "id": 14344292
       },
       {
@@ -67,11 +67,26 @@
         "day": "Wed",
         "dayNum": 3,
         "date": "2026-12-30",
+        "customer": "Payal Kiyawat",
+        "address": "20915 45th Place West\nLynnwood, WA 98036",
+        "phone": "6505344717",
+        "package": "Move-In/Out",
+        "time": "<b>2026-12-30 09:00AM - 02:00PM PST</b>",
+        "price": "750.00",
+        "payment": "None",
+        "notes": "<p>Please give the client a walkthrough after you're done, and please make sure that they are satisfied with the cleaning. Thank you!</p>",
+        "team": "Sarina/Megan",
+        "id": 15391621
+      },
+      {
+        "day": "Wed",
+        "dayNum": 3,
+        "date": "2026-12-30",
         "customer": "Lokesh Paliwal",
         "address": "13848 Southeast 10th Street\nBellevue, WA 98005",
         "phone": "4259227848",
         "package": "Premium Biweekly",
-        "time": "<b>2026-12-30 01:00PM - 03:45PM PST</b>",
+        "time": "<b>2026-12-30 02:00PM - 04:45PM PST</b>",
         "price": "378.00",
         "payment": "None",
         "notes": " | <p><span style=\"color: rgb(51, 51, 51); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243);\">They don't need all areas of the home cleaned, just the bathrooms, main living areas and kitchen. Used online 3D floorplan of their home from developer ~3000sqft of the cleaning space they are asking&nbsp;</span></p><p><span style=\"color: rgb(51, 51, 51); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243);\">The wife works at home and will be the main contact and will do a walk through.</span></p>",
@@ -137,7 +152,7 @@
         "price": "325.00",
         "payment": "None",
         "notes": "Regular Cleaning Schedule",
-        "team": "Megan/Tish",
+        "team": "Claire/Megan",
         "id": 14344292
       },
       {
@@ -199,7 +214,7 @@
         "price": "750.00",
         "payment": "None",
         "notes": "<p>Please give the client a walkthrough after you're done, and please make sure that they are satisfied with the cleaning. Thank you!</p>",
-        "team": "Sarina",
+        "team": "Sarina/Megan",
         "id": 15391621
       },
       {
@@ -233,39 +248,22 @@
         "id": 13678172
       }
     ],
-    "erika": [
+    "sarah": [
       {
         "day": "Tue",
         "dayNum": 2,
         "date": "2026-12-29",
-        "customer": "Maggie Brown",
-        "address": "3050 118th Avenue SoutheastJ304\nBellevue, WA 98005",
-        "phone": "2087316060",
-        "package": "Premium Monthly",
-        "time": "<b>2026-12-29 12:00PM - 01:00PM PST</b>",
-        "price": "206.00",
+        "customer": "Navneet Paliwal",
+        "address": "3290 165th Place Northeast\nBellevue, WA 98008",
+        "phone": "425-922-3346",
+        "package": "Touch-Up Biweekly",
+        "time": "<b>2026-12-29 10:30AM - 12:45PM PST</b>",
+        "price": "230.00",
         "payment": "None",
-        "notes": "",
-        "team": "Erika",
-        "id": 15011318
+        "notes": " | <p>Lokesh's Parents</p><p>Recurring: 2 bedrooms upstairs just need spot checking on a bi-weekly visit quick vacuum at most., Guest bath needs to be spot checked. Kitchen gets heavily used so need to make sure we rotate certain areas that get cleaned to get the build up</p>",
+        "team": "Sarah/Erika",
+        "id": 14724842
       },
-      {
-        "day": "Wed",
-        "dayNum": 3,
-        "date": "2026-12-30",
-        "customer": "Lokesh Paliwal",
-        "address": "13848 Southeast 10th Street\nBellevue, WA 98005",
-        "phone": "4259227848",
-        "package": "Premium Biweekly",
-        "time": "<b>2026-12-30 01:00PM - 03:45PM PST</b>",
-        "price": "378.00",
-        "payment": "None",
-        "notes": " | <p><span style=\"color: rgb(51, 51, 51); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243);\">They don't need all areas of the home cleaned, just the bathrooms, main living areas and kitchen. Used online 3D floorplan of their home from developer ~3000sqft of the cleaning space they are asking&nbsp;</span></p><p><span style=\"color: rgb(51, 51, 51); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243);\">The wife works at home and will be the main contact and will do a walk through.</span></p>",
-        "team": "Erika/Megan",
-        "id": 14106018
-      }
-    ],
-    "sarah": [
       {
         "day": "Wed",
         "dayNum": 3,
@@ -280,6 +278,38 @@
         "notes": " | <p><b>APT# N403&nbsp;</b></p><p>Spectra Building, there’s visitor parking as well as future residents parking.&nbsp;</p>",
         "team": "Sarah",
         "id": 15113665
+      }
+    ],
+    "erika": [
+      {
+        "day": "Tue",
+        "dayNum": 2,
+        "date": "2026-12-29",
+        "customer": "Navneet Paliwal",
+        "address": "3290 165th Place Northeast\nBellevue, WA 98008",
+        "phone": "425-922-3346",
+        "package": "Touch-Up Biweekly",
+        "time": "<b>2026-12-29 10:30AM - 12:45PM PST</b>",
+        "price": "230.00",
+        "payment": "None",
+        "notes": " | <p>Lokesh's Parents</p><p>Recurring: 2 bedrooms upstairs just need spot checking on a bi-weekly visit quick vacuum at most., Guest bath needs to be spot checked. Kitchen gets heavily used so need to make sure we rotate certain areas that get cleaned to get the build up</p>",
+        "team": "Sarah/Erika",
+        "id": 14724842
+      },
+      {
+        "day": "Tue",
+        "dayNum": 2,
+        "date": "2026-12-29",
+        "customer": "Maggie Brown",
+        "address": "3050 118th Avenue SoutheastJ304\nBellevue, WA 98005",
+        "phone": "2087316060",
+        "package": "Premium Monthly",
+        "time": "<b>2026-12-29 01:00PM - 02:00PM PST</b>",
+        "price": "206.00",
+        "payment": "None",
+        "notes": "",
+        "team": "Erika",
+        "id": 15011318
       },
       {
         "day": "Wed",
@@ -289,12 +319,27 @@
         "address": "12632 se 61\nBellevue, WA 98006",
         "phone": "8327445561",
         "package": "Premium Biweekly",
-        "time": "<b>2026-12-30 11:30AM - 01:15PM PST</b>",
+        "time": "<b>2026-12-30 10:00AM - 11:45AM PST</b>",
         "price": "246.00",
         "payment": "None",
         "notes": " | Lockbox on railing 4123 or some times door is unlocked",
-        "team": "Sarah",
+        "team": "Erika",
         "id": 14597645
+      },
+      {
+        "day": "Wed",
+        "dayNum": 3,
+        "date": "2026-12-30",
+        "customer": "Lokesh Paliwal",
+        "address": "13848 Southeast 10th Street\nBellevue, WA 98005",
+        "phone": "4259227848",
+        "package": "Premium Biweekly",
+        "time": "<b>2026-12-30 02:00PM - 04:45PM PST</b>",
+        "price": "378.00",
+        "payment": "None",
+        "notes": " | <p><span style=\"color: rgb(51, 51, 51); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243);\">They don't need all areas of the home cleaned, just the bathrooms, main living areas and kitchen. Used online 3D floorplan of their home from developer ~3000sqft of the cleaning space they are asking&nbsp;</span></p><p><span style=\"color: rgb(51, 51, 51); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243);\">The wife works at home and will be the main contact and will do a walk through.</span></p>",
+        "team": "Erika/Megan",
+        "id": 14106018
       }
     ],
     "vance": [
